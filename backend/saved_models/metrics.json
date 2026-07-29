@@ -1,0 +1,34 @@
+{
+  "best_model": "Logistic Regression",
+  "classes": [
+    "ham",
+    "phishing",
+    "spam"
+  ],
+  "comparison": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9385,
+      "precision_macro": 0.9029,
+      "recall_macro": 0.934,
+      "f1_macro": 0.916,
+      "roc_auc_macro": 0.9902,
+      "train_time_seconds": 0.14
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9722,
+      "precision_macro": 0.9477,
+      "recall_macro": 0.9576,
+      "f1_macro": 0.9525,
+      "roc_auc_macro": 0.997,
+      "train_time_seconds": 2.65
+    },
+    "Random Forest": {
+      "accuracy": 0.9722,
+      "precision_macro": 0.9558,
+      "recall_macro": 0.953,
+      "f1_macro": 0.9543,
+      "roc_auc_macro": 0.997,
+      "train_time_seconds": 90.07
+    }
+  }
+}

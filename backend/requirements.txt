@@ -1,0 +1,26 @@
+# --- Core data handling ---
+pandas
+numpy
+
+# --- Machine learning ---
+scikit-learn
+joblib
+
+# --- Text preprocessing ---
+nltk
+
+# --- Visualization ---
+matplotlib
+
+# --- Backend API ---
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# --- Notebooks (dataset exploration) ---
+jupyter
+
+# --- Phase 14 only: DistilBERT comparison (not needed for the base model) ---
+torch
+transformers

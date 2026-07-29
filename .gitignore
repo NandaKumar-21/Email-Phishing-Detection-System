@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.pyc
+backend/venv/
+
+# --- Raw datasets ---
+# ~260MB total, and phishing_email.csv alone (106MB) exceeds GitHub's
+# 100MB per-file limit. Datasets belong in data storage, not git - the
+# README documents where to get them.
+backend/data/*.csv
+
+# --- Generated at runtime, not source ---
+backend/history.db
+backend/notebooks/*.log
+
+# --- Large/experimental model artifacts ---
+# The shipped model (saved_models/model.joblib, vectorizer.joblib) is
+# small (~300KB combined) and IS committed - it's what predict.py needs
+# to run out of the box. The Phase 14 DistilBERT checkpoint is a
+# ~250MB+ full transformer checkpoint and is excluded.
+backend/saved_models/distilbert_best/
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/dist/
+
+# --- OS/editor cruft ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+,accuracy,precision_macro,recall_macro,f1_macro,roc_auc_macro,train_time_seconds
+Multinomial Naive Bayes,0.9385,0.9029,0.934,0.916,0.9902,0.14
+Logistic Regression,0.9722,0.9477,0.9576,0.9525,0.997,2.65
+Random Forest,0.9722,0.9558,0.953,0.9543,0.997,90.07
